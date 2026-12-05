@@ -8,6 +8,7 @@ Most of my commercial code lives in private company repositories. What you see h
 
 #### Pet projects
 
+- **[SongTwin](https://songtwin.com/en/)**: a fan-made finder for the Audio Twin card in Spotify Wrapped 2026. Upload your two Wrapped screenshots (read right on the phone) or fill in a short form, and it finds the person whose card mirrors yours. You can also compare with a friend by link and download a story poster with a QR code. A live Canvas 2D globe, 12 languages, emails in every language. Astro on Cloudflare Workers and D1, Tesseract.js, deployed by GitHub Actions.
 - **[MONOLITH](https://monolith-gilt-two.vercel.app/)**: an interactive web build of Dan Neuenhaus's MONOLITH motion design, a logistics terminal you can actually use, with a small 3D game at the end. TypeScript, three.js, Web Animations API, Web Audio API.
 - **[Pixel Pong](https://pixel-pong.online/)**: pixel-art table tennis with peer-to-peer multiplayer over WebRTC and deterministic physics on Canvas 2D. Vue 3, TypeScript, Docker. [Source](https://github.com/KostyaDemchenko/pingpong)
 
